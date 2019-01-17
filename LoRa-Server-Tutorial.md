@@ -1,1 +1,4 @@
 Welcome to the loraserver wiki!
+
+
+1. Installing LoRa Server Raspberrypi with RisingHF [[here](https://github.com/jordy33/loraserver/wiki/Install-LoRa-Server-Raspberry-pi--with-RisingHF---IoT-Discovery-Kit)]
