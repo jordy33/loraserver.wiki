@@ -15,18 +15,23 @@ The lora-gateway-os-full image provides all the components needed for a full LoR
 It comes with the following services pre-installed:
 
 **Monit**
+
 Monit is a daemon for monitoring services. It automatically restarts a service when it has crashed. Especially for Raspberry Pi 3 based gateways, this is useful as it sometimes takes a couple of attempts to start the Semtech packet-forwarder.
 
 **Semtech packet-forwarder**
+
 The Semtech packet-forwarder handles the interaction with the LoRa concentrator chipset.
 
 **LoRa Gateway Bridge**
+
 The LoRa Gateway Bridge abstracts the Semtech packet-forwarder UDP data into MQTT messages.
 
 **LoRa Server**
+
 LoRa Server provides a LoRaWAN network-server.
 
-LoRa (App) Server
+**LoRa (App) Server**
+
 LoRa App Server provides a LoRaWAN application-server and web-interface for managing the gateway, applications and devices.
 
 ### First use
