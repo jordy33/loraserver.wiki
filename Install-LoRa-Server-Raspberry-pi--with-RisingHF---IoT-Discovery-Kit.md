@@ -39,7 +39,7 @@ The default username is admin, the default password is admin.
 
 This will prompt the following message:
 
-![](https://github.com/jordy33/loraserver/blob/master/images/02.prompt.png?raw=true)
+![](https://github.com/jordy33/loraserver/blob/master/images/02.promptserver.png?raw=true)
 
 
 First You must execute the sudo **gateway-config** to configure the channel-configuration that the gateway must use. The initial password is: admin
