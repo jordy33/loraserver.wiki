@@ -1,0 +1,22 @@
+### Configuring Lora Server
+
+![](https://github.com/jordy33/java/blob/master/setup/01.AddNetButton.png?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+![](https://github.com/jordy33/java/blob/master/setup/?raw=true)
+
