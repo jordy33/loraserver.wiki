@@ -24,9 +24,22 @@ _In the Left Panel click Device Profiles and then click on create_
 _In the Left Panel click Applications and then click create_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/08.CreateAplication.png?raw=true)
 _Click the plus sign to create a Device for the application_
+You can get the Device EUI. Consulting your Device with AT commands:
+```
+AT+ID
++ID: DevAddr, 01:D2:66:62
++ID: DevEui, 47:5A:C8:68:00:39:00:29
++ID: AppEui, 52:69:73:69:6E:67:48:46
+``` 
 ![](https://github.com/jordy33/loraserver/blob/master/setup/09.CreateDevice.png?raw=true)
-
-![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
+_Select The Activation tab and add the device address, Network Session Key and Application Session_
+```
+NETWORK SESSION KEY
+2b 7e 15 16 28 ae d2 a6 ab f7 15 88 09 cf 4f 3c
+APPLICATION SESSION KEY
+2b 7e 15 16 28 ae d2 a6 ab f7 15 88 09 cf 4f 3c
+```
+![](https://github.com/jordy33/loraserver/blob/master/setup/10.ConfigActivation.png?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
