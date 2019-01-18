@@ -15,13 +15,13 @@ _Select Gateway Discovery tab_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/04.ClickGatewayDisc.png?raw=true)
 _Enable gateway Discovery_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/05.EnablegatewayDisc.png?raw=true)
-_Goto Gateways and Click the plus sign to add a Gateway._
+_In the Left Panel click Gateways and Click the plus sign to add a Gateway._
 ![](https://github.com/jordy33/loraserver/blob/master/setup/06.AddGateway.png?raw=true)
 
-_Goto Left Panel Device Profiles click on create and add one_
+_In the Left Panel click Device Profiles and then click on create_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/07.AddDeviceProfile.png?raw=true)
 
-_In the Left Panel click Applications and then create _
+_In the Left Panel click Applications and then click create_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/08.CreateAplication.png?raw=true)
 
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
