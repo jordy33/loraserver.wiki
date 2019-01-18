@@ -23,8 +23,9 @@ _In the Left Panel click Device Profiles and then click on create_
 
 _In the Left Panel click Applications and then click create_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/08.CreateAplication.png?raw=true)
+_Click the plus sign to create a Device for the application_
+![](https://github.com/jordy33/loraserver/blob/master/setup/09.CreateDevice.png?raw=true)
 
-![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
