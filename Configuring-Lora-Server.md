@@ -1,7 +1,6 @@
 ### Configuring Lora Server
 
-**Adding Network Server**
-![](https://github.com/jordy33/loraserver/blob/master/setup/01.AddNetButton.png?raw=true)
+
 **Add Network Server**
 ![](https://github.com/jordy33/loraserver/blob/master/setup/02.AddNetServer.png?raw=true)
 **Click on Gateway Discovery**
