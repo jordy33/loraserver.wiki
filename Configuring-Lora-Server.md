@@ -26,6 +26,7 @@ _In the Left Panel click Device Profiles and then click on create_
 
 _In the Left Panel click Applications and then click create_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/08.CreateAplication.png?raw=true)
+
 _Click the plus sign to create a Device for the application_
 You can get the Device EUI. Consulting your Device with AT commands:
 ```
@@ -44,10 +45,13 @@ APPLICATION SESSION KEY
 2b 7e 15 16 28 ae d2 a6 ab f7 15 88 09 cf 4f 3c
 ```
 ![](https://github.com/jordy33/loraserver/blob/master/setup/10.ConfigActivation.png?raw=true)
+
 _Select Integrations tab and click Create_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/11.CreateIntegrations.png?raw=true)
+
 _Select HTTP integration_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/12.TypeOfIntegrations.png?raw=true)
+
 _Configure the Integration_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/13.ConfigIntegrations.png?raw=true)
 
@@ -89,6 +93,8 @@ AT+CMSGHEX="d8 37 be df ce bf 3e 74 a0 63 a5 78 84 4a"
 ### Check Received Data:
 
 ![](https://github.com/jordy33/loraserver/blob/master/setup/14.LiveData.png?raw=true)
+
 ![](https://github.com/jordy33/loraserver/blob/master/setup/15.lorawanframes.png?raw=true)
+
 ![](https://github.com/jordy33/loraserver/blob/master/setup/16.Downlink.png?raw=true)
 
