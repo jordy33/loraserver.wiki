@@ -15,7 +15,7 @@ _Select Network Discovery tab_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/04.ClickGatewayDisc.png?raw=true)
 _Enable gateway Discovery_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/05.EnablegatewayDisc.png?raw=true)
-_Goto Gateways and Click the plus sign to add a Gateway. Fill the fields (below) _
+_Goto Gateways and Click the plus sign to add a Gateway._
 ![](https://github.com/jordy33/loraserver/blob/master/setup/06.AddGateway.png?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
