@@ -31,7 +31,7 @@ _Click the plus sign to create a Device for the application_
 You can get the Device EUI. Consulting your Device with AT commands:
 ```
 AT+ID
-+ID: DevAddr, 01:D2:66:62
++ID: DevAddr, 01:A0:8D:29
 +ID: DevEui, 47:5A:C8:68:00:39:00:29
 +ID: AppEui, 52:69:73:69:6E:67:48:46
 ``` 
