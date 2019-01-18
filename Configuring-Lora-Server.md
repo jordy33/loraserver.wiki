@@ -11,7 +11,7 @@ localhost:8000
 
 _Click in the server Name (Have a look below)_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/03.ClickDWIM.png?raw=true)
-_Select Network Discovery tab_
+_Select Gateway Discovery tab_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/04.ClickGatewayDisc.png?raw=true)
 _Enable gateway Discovery_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/05.EnablegatewayDisc.png?raw=true)
