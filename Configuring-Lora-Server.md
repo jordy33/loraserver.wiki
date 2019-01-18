@@ -17,7 +17,8 @@ _Enable gateway Discovery_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/05.EnablegatewayDisc.png?raw=true)
 _Goto Gateways and Click the plus sign to add a Gateway._
 ![](https://github.com/jordy33/loraserver/blob/master/setup/06.AddGateway.png?raw=true)
-![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
+_Goto Left Panel Device Profiles click on create and add one_
+![](https://github.com/jordy33/loraserver/blob/master/setup/07.AddDeviceProfile.png?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
 ![](https://github.com/jordy33/loraserver/blob/master/setup/?raw=true)
