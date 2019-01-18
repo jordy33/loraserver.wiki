@@ -46,3 +46,45 @@ _Select HTTP integration_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/12.TypeOfIntegrations.png?raw=true)
 _Configure the Integration_
 ![](https://github.com/jordy33/loraserver/blob/master/setup/13.ConfigIntegrations.png?raw=true)
+
+### Configure the Radio in the Device
+Display Channels command:
+```
+AT+CH
+```
+Response
+```
++CH: 3; 0,868100000,DR0,DR5; 1,868300000,DR0,DR5; 2,868500000,DR0,DR5; 
+```
+Delete channel command:
+```
+AT+CH=1, 0
+AT+CH=2, 0
+AT+CH=3, 0
+...
+AT+CH=71, 0
+```
+Configure 7 channels to the Radio with the following commands:
+```
+AT+CH=0, 902.3,DR0,DR3
+AT+CH=1, 902.5,DR0,DR3
+AT+CH=2, 902.7,DR0,DR3
+AT+CH=3, 902.9,DR0,DR3
+AT+CH=4, 903.1,DR0,DR3
+AT+CH=5, 903.3,DR0,DR3
+AT+CH=6, 903.5,DR0,DR3
+AT+CH=7, 903.7,DR0,DR3
+```
+Send a Package
+```
+at+mode=lwabp
+at+dr=1
+AT+CMSGHEX="d8 37 be df ce bf 3e 74 a0 63 a5 78 84 4a"
+```
+
+### Check Received Data:
+
+![](https://github.com/jordy33/loraserver/blob/master/setup/14.LiveData.png?raw=true)
+![](https://github.com/jordy33/loraserver/blob/master/setup/15.lorawanframes.png?raw=true)
+![](https://github.com/jordy33/loraserver/blob/master/setup/16.Downlink.png?raw=true)
+
