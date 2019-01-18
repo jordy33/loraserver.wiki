@@ -35,6 +35,7 @@ AT+ID
 +ID: AppEui, 52:69:73:69:6E:67:48:46
 ``` 
 ![](https://github.com/jordy33/loraserver/blob/master/setup/09.CreateDevice.png?raw=true)
+
 _Select The Activation tab and add the device address, Network Session Key and Application Session to activate_
 ```
 NETWORK SESSION KEY
