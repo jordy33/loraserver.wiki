@@ -7,7 +7,7 @@ sudo apt-get install mosquitto
 sudo apt-get install mosquitto-clients
 ```
 
-Test Mosquitto
+### Test Mosquitto
 ```
 mosquitto_sub -v -h localhost -p 1883 -t '#'
 
@@ -15,12 +15,12 @@ mosquitto_pub -h localhost -t test -m "hello world"
 mosquitto_pub -h 18.223.97.175 -t test -m "hello world"
 ```
 
-Installing Postgresql
+### Installing Postgresql
 ```
 sudo apt-get install postgresql
 ```
 
-Installing Redis Database
+### Installing Redis Database
 ```
 sudo apt-get install redis-server
 ```
@@ -42,4 +42,21 @@ create database loraserver_ns with owner loraserver_ns;
 
 -- exit the prompt
 \q
+```
+
+### To verify if the user and database have been setup correctly, try to connect to it:
+```
+psql -h localhost -U loraserver_ns -W loraserver_ns
+```
+
+### LoRa Server Debian repository
+The LoRa Server project provides pre-compiled binaries packaged as Debian (.deb) packages. In order to activate this repository, execute the following commands:
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 1CE2AFD36DBCCA00
+sudo echo "deb https://artifacts.loraserver.io/packages/2.x/deb stable main" | sudo tee /etc/apt/sources.list.d/loraserver.list
+sudo apt-get update
+```
+Install LoRa Server
+```
+
 ```
