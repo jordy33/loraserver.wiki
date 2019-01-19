@@ -76,3 +76,11 @@ $ sudo systemctl start loraserver
 
 Created symlink from /etc/systemd/system/multi-user.target.wants/loraserver.service to /lib/systemd/system/loraserver.service.
 ```
+Change Network server band to:
+```
+ name="US_902_928"
+```
+Change time zone to:
+```
+America/Mexico_City
+```
