@@ -88,3 +88,24 @@ Change time zone to:
 ```
 America/Mexico_City
 ```
+
+
+### Install LoRa App Server
+
+```
+sudo apt-get install lora-app-server
+```
+
+Edit config:
+```
+sudo vim /etc/lora-app-server/lora-app-server.toml
+```
+Change postgres du
+```
+dsn="postgres://loraserver_ns:loraserver_ns@localhost/loraserver_ns?sslmode=disable"
+```
+
+Start Server:
+```
+sudo systemctl start lora-app-server
+```
