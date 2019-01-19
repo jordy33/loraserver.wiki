@@ -58,5 +58,21 @@ sudo apt-get update
 ```
 Install LoRa Server
 ```
+sudo apt-get install loraserver
+```
 
+Will Response
+```
+
+---------------------------------------------------------------------------------
+A sample configuration file has been copied to: /etc/loraserver/loraserver.toml
+After setting the correct values, run the following command to start loraserver:
+
+$ sudo systemctl start loraserver
+---------------------------------------------------------------------------------
+
+
+
+
+Created symlink from /etc/systemd/system/multi-user.target.wants/loraserver.service to /lib/systemd/system/loraserver.service.
 ```
