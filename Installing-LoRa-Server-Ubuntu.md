@@ -34,8 +34,8 @@ sudo -u postgres psql
 
 Within the the PostgreSQL prompt, enter the following queries:
 ```
--- create the loraserver_ns user with password 'dbpassword'
-create role loraserver_ns with login password 'dbpassword';
+-- create the loraserver_ns user with password 'loraserver_ns'
+create role loraserver_ns with login password 'loraserver_ns';
 
 -- create the loraserver_ns database
 create database loraserver_ns with owner loraserver_ns;
@@ -75,6 +75,10 @@ $ sudo systemctl start loraserver
 
 
 Created symlink from /etc/systemd/system/multi-user.target.wants/loraserver.service to /lib/systemd/system/loraserver.service.
+```
+Change Postgres DSN 
+```
+dsn="postgres://loraserver_ns:loraserver_ns@localhost/loraserver_ns?sslmode=disable"
 ```
 Change Network server band to:
 ```
