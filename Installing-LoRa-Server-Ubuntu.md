@@ -95,17 +95,42 @@ America/Mexico_City
 ```
 sudo apt-get install lora-app-server
 ```
+### Creating an user and database
+```
+sudo -u postgres psql
+```
+**Within the PostgreSQL prompt, enter the following queries:**
+```
+-- create the loraserver_as user
+create role loraserver_as with login password 'dbpassword';
 
-Edit config:
+-- create the loraserver_as database
+create database loraserver_as with owner loraserver_as;
+
+-- enable the trigram extension
+\c loraserver_as
+create extension pg_trgm;
+
+-- exit the prompt
+\q
+```
+
+### To verify if the user and database have been setup correctly, try to connect to it:
+```
+psql -h localhost -U loraserver_as -W loraserver_as
+```
+### Edit config:
 ```
 sudo vim /etc/lora-app-server/lora-app-server.toml
 ```
-Change postgres du
+Change 
 ```
 dsn="postgres://loraserver_ns:loraserver_ns@localhost/loraserver_ns?sslmode=disable"
+ [application_server.external_api]
+  jwt_secret="verysecret"
 ```
 
-Start Server:
+### Start Server:
 ```
 sudo systemctl start lora-app-server
 ```
