@@ -85,4 +85,30 @@ Edit global_conf_us915.json:
 
 Create link to change configuration:
 ```
+sudo ln -sf global_conf_us915.json global_conf.json
+```
+Enable service and start:
+```
+sudo systemctl enable pktfwd
+sudo systemctl restart pktfwd
+```
+
+Check Status:
+```
+sudo systemctl status pktfwd
+```
+Result:
+```
+● pktfwd.service - packet forwarder
+   Loaded: loaded (/lib/systemd/system/pktfwd.service; enabled)
+   Active: active (running) since Mon 2019-01-21 18:56:12 UTC; 9s ago
+ Main PID: 28186 (pktfwd.sh)
+   CGroup: /system.slice/pktfwd.service
+           ├─28186 /bin/bash /opt/risinghf/pktfwd/pktfwd.sh
+           └─28212 ./pktfwdbin
+
+Jan 21 18:56:12 rhf2s008 systemd[1]: Started packet forwarder.
+Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Gateway_ID set to b827ebFFFE764343
+Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Gateway reset successfully
+Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Packet_forwarder V1 protocol selected
 ```
