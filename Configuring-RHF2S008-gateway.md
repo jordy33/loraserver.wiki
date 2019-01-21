@@ -112,3 +112,34 @@ Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Gateway_ID set to b827ebFFFE764343
 Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Gateway reset successfully
 Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Packet_forwarder V1 protocol selected
 ```
+
+Reverse
+```
+-----------
+[sudo] password for rxhf: 
+● pktfwd.service - packet forwarder
+   Loaded: loaded (/lib/systemd/system/pktfwd.service; disabled)
+   Active: inactive (dead)
+
+-----------
+[Unit]
+Description=packet forwarder
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Restart=always
+RestartSec=5
+WorkingDirectory=/opt/risinghf/pktfwd/
+ExecStart=/opt/risinghf/pktfwd/pktfwd.sh
+ExecStopPost=/usr/local/sbin/gwrst
+
+[Install]
+WantedBy=multi-user.target
+
+-----
+
+/opt/risinghf/pktfwd/global_conf_us915.json 
+
+-----
+```
