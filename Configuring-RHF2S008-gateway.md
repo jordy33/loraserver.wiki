@@ -143,9 +143,33 @@ WantedBy=multi-user.target
 
 -----
 ```
+### Installing MQTT:
+First things first, update your packages.
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+Now, you need to add the Mosquitto repository. Enter the following commands.
+```
+sudo wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
+sudo apt-key add mosquitto-repo.gpg.key
+sudo rm mosquitto-repo.gpg.key
+```
+Next, make the repository available to apt-get. First we need to change to the apt sources list directory.
+```	
+cd /etc/apt/sources.list.d/
+```
+Now install the packages list for your Jessie of Raspbian.
+```	
+sudo wget http://repo.mosquitto.org/debian/mosquitto-jessie.list
+```
+Now update apt information and install Mosquitto.
+```
+sudo apt-get update
+sudo apt-get install mosquitto mosquitto-clients
+```
 
-
-Installing gateway:
+### Installing gateway:
 
 ```
 rxhf@rhf2s008:/usr/bin $ sudo apt-get install lora-gateway-bridge
