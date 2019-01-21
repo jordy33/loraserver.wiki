@@ -143,3 +143,40 @@ WantedBy=multi-user.target
 
 -----
 ```
+
+
+Installing gateway:
+
+```
+rxhf@rhf2s008:/usr/bin $ sudo apt-get install lora-gateway-bridge
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following NEW packages will be installed:
+  lora-gateway-bridge
+0 upgraded, 1 newly installed, 0 to remove and 139 not upgraded.
+Need to get 4,038 kB of archives.
+After this operation, 9,857 kB of additional disk space will be used.
+Get:1 https://artifacts.loraserver.io/packages/2.x/deb/ stable/main lora-gateway-bridge armhf 2.6.2 [4,038 kB]
+Fetched 4,038 kB in 4s (838 kB/s)                  
+Selecting previously unselected package lora-gateway-bridge.
+(Reading database ... 34244 files and directories currently installed.)
+Preparing to unpack .../lora-gateway-bridge_2.6.2_armhf.deb ...
+Unpacking lora-gateway-bridge (2.6.2) ...
+Setting up lora-gateway-bridge (2.6.2) ...
+
+
+
+
+---------------------------------------------------------------------------------
+A sample configuration file has been copied to: /etc/lora-gateway-bridge/lora-gateway-bridge.toml
+After setting the correct values, run the following command to start lora-gateway-bridge:
+
+$ sudo systemctl start lora-gateway-bridge
+---------------------------------------------------------------------------------
+
+
+
+
+Created symlink from /etc/systemd/system/multi-user.target.wants/lora-gateway-bridge.service to /lib/systemd/system/lora-gateway-bridge.service.
+```
