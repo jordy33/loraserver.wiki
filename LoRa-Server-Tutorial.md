@@ -19,7 +19,7 @@ _The components are:_
 
 [[Installing 8-channel LoRaWAN gateway RHF2S008 ](https://github.com/jordy33/loraserver/wiki/Configuring-RHF2S008-gateway)]
 ***
-
+![](https://github.com/jordy33/loraserver/blob/master/images/05.loraserver.png?raw=true)
 * LoRa Server (_Installed in the cloud_)
 * LoRa App Server (_Installed in the cloud_)
 * LoRa Geo Server (_Installed in the cloud_)
