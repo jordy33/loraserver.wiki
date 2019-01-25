@@ -8,7 +8,8 @@ The following images are provided:
 
 * Flash the SD Card image using for example Etcher [[here](https://www.balena.io/etcher/)] on a SD Card.
 
-lora-gateway-os-full
+**Select: lora-gateway-os-full**
+
 ### Features
 The lora-gateway-os-full image provides all the components needed for a full LoRa Server + LoRa App Server environment running on the gateway. It is intended for getting started with LoRaWAN, the LoRa Server project or for small deployments.
 
