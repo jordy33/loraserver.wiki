@@ -7,17 +7,16 @@ I.Stand Alone with Raspberry pi:
 II. Component Install:
 
 * The components are:
-
 ***
-
+* LoRaWAN devices . (By Example panic button,weather station,smart meter...etc)
 ***
-
-* LoRaWAN devices
-* LoRa gateway
+* LoRa gateway (packet-forwarder)
 * LoRa Gateway Bridge
+***
 * LoRa Server
 * LoRa Geo Server
 * LoRa App Server
+***
 * Application
 
 
