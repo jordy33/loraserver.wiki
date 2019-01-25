@@ -177,8 +177,11 @@ sudo /etc/init.d/lora-gateway-bridge [start|stop|restart|status]
 Now you’ve setup LoRa Gateway Bridge and your gateway is configured to forward it’s data to it, it is a good time to verify that data is actually comming in. This can be done by looking at the LoRa Gateway Bridge log output.
 
 Like the previous step, which command you need to use for viewing the log output depends on if your distribution uses init.d or systemd.
+
 **init.d**
+
 All logs are written to _/var/log/lora-gateway-bridge/lora-gateway-bridge.log. To view and follow this logfile:_
+
 ```
 tail -f /var/log/lora-gateway-bridge/lora-gateway-bridge.log
 ```
