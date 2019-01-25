@@ -10,6 +10,7 @@ _The components are:_
 ***
 
 * LoRaWAN devices. (One Channel) (_Installed in the 1-channel sensor_)
+
 (By Example panic button,weather station,smart meter...etc)
 ***
 * LoRa gateway (packet-forwarder) (_Installed in the 8-channel LoRaWAN gateway_)
