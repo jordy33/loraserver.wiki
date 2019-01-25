@@ -8,23 +8,24 @@ Welcome to the LoRa server wiki!
 
 _The components are:_
 ***
-1. LoRaWAN devices. (One Channel) (By Example panic button,weather station,smart meter...etc)
+* LoRaWAN devices. (One Channel) (By Example panic button,weather station,smart meter...etc)
 ***
 _Installed in the 8-channel LoRaWAN gateway_
 
-2. LoRa gateway (packet-forwarder)
-3. LoRa Gateway Bridge
+* LoRa gateway (packet-forwarder)
+* LoRa Gateway Bridge
+[[Installing 8-channel LoRaWAN gateway RHF2S008 ](https://github.com/jordy33/loraserver/wiki/Configuring-RHF2S008-gateway)]
 ***
 _Installed in the cloud (AWS, Digital Ocean, etc)_
 
-4. LoRa Server
-5. LoRa App Server
-6. LoRa Geo Server
+* LoRa Server
+* LoRa App Server
+* LoRa Geo Server
 ***
 _Installed in bridge.dwim.mx_
 
 7. Application
 ***
 
-1. Installing 8-channel LoRaWAN gateway RHF2S008 [[here](https://github.com/jordy33/loraserver/wiki/Configuring-RHF2S008-gateway)]
+
 2. Installing LoRa server/app in AWS [[here](https://github.com/jordy33/loraserver/wiki/Installing-LoRa-Server-Ubuntu)]
