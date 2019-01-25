@@ -13,7 +13,7 @@ _The components are:_
 
 (By Example panic button,weather station,smart meter...etc)
 ***
-![RHF2S008](https://pp.userapi.com/c840430/v840430839/350f/3jkGzK-EUEw.jpg)
+![](https://github.com/jordy33/loraserver/blob/master/images/04.RHF2S008.png?raw=true)
 * LoRa gateway (packet-forwarder) (_Installed in the 8-channel LoRaWAN gateway_)
 * LoRa Gateway Bridge (_Installed in the 8-channel LoRaWAN gateway_)
 
