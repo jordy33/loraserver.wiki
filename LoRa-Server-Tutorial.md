@@ -16,6 +16,7 @@ _The components are:_
 
 ***
 * LoRa gateway (packet-forwarder and bridge)  (_Installed in the 8-channel LoRaWAN gateway_)  
+
 ![](https://github.com/jordy33/loraserver/blob/master/images/04.RHF2S008.png?raw=true)
 
 
