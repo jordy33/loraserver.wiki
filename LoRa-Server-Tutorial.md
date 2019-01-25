@@ -6,7 +6,7 @@ Welcome to the LoRa server wiki!
 
 ### II. Component Install:
 
-* The components are:
+_The components are:_
 ***
 * LoRaWAN devices. (One Channel) (By Example panic button,weather station,smart meter...etc)
 ***
