@@ -14,6 +14,7 @@ _Installed in the 8-channel LoRaWAN gateway_
 
 * LoRa gateway (packet-forwarder)
 * LoRa Gateway Bridge
+
 [[Installing 8-channel LoRaWAN gateway RHF2S008 ](https://github.com/jordy33/loraserver/wiki/Configuring-RHF2S008-gateway)]
 ***
 _Installed in the cloud (AWS, Digital Ocean, etc)_
