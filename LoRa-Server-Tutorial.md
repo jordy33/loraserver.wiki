@@ -7,6 +7,11 @@ I.Stand Alone with Raspberry pi:
 II. Component Install:
 
 * The components are:
+
+***
+
+***
+
 * LoRaWAN devices
 * LoRa gateway
 * LoRa Gateway Bridge
