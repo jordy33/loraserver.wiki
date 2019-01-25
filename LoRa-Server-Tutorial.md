@@ -11,15 +11,18 @@ _The components are:_
 1. LoRaWAN devices. (One Channel) (By Example panic button,weather station,smart meter...etc)
 ***
 _Installed in the 8-channel LoRaWAN gateway_
+
 2. LoRa gateway (packet-forwarder)
 3. LoRa Gateway Bridge
 ***
 _Installed in the cloud (AWS, Digital Ocean, etc)_
+
 4. LoRa Server
 5. LoRa App Server
 6. LoRa Geo Server
 ***
 _Installed in bridge.dwim.mx_
+
 7. Application
 ***
 
