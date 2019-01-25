@@ -8,7 +8,9 @@ Welcome to the LoRa server wiki!
 
 _The components are:_
 ***
-* LoRaWAN devices. (One Channel) (By Example panic button,weather station,smart meter...etc)
+_Installed in the 1-channel sensor_
+* LoRaWAN devices. (One Channel) 
+(By Example panic button,weather station,smart meter...etc)
 ***
 _Installed in the 8-channel LoRaWAN gateway_
 
