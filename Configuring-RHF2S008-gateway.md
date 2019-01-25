@@ -69,8 +69,8 @@ Edit global_conf_us915.json:
         "gateway_ID": "AA555A0000000000",
         /* change with default server address/ports, or overwrite in local_conf.json */
         "server_address": "localhost",
-        "serv_port_up": 1700,
-        "serv_port_down": 1700,
+        "serv_port_up": 1680,
+        "serv_port_down": 1680,
         /* adjust the following parameters for your network */
         "keepalive_interval": 10,
         "stat_interval": 30,
@@ -113,36 +113,7 @@ Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Gateway reset successfully
 Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Packet_forwarder V1 protocol selected
 ```
 
-Reverse
-```
------------
-[sudo] password for rxhf: 
-● pktfwd.service - packet forwarder
-   Loaded: loaded (/lib/systemd/system/pktfwd.service; disabled)
-   Active: inactive (dead)
 
------------
-[Unit]
-Description=packet forwarder
-Wants=network-online.target
-After=network-online.target
-
-[Service]
-Restart=always
-RestartSec=5
-WorkingDirectory=/opt/risinghf/pktfwd/
-ExecStart=/opt/risinghf/pktfwd/pktfwd.sh
-ExecStopPost=/usr/local/sbin/gwrst
-
-[Install]
-WantedBy=multi-user.target
-
------
-
-/opt/risinghf/pktfwd/global_conf_us915.json 
-
------
-```
 ### Installing MQTT:
 First things first, update your packages.
 ```
@@ -171,36 +142,47 @@ sudo apt-get install mosquitto mosquitto-clients
 
 ### Installing gateway:
 
+The LoRa Server project provides pre-compiled binaries packaged as Debian (.deb) packages. In order to activate this repository, execute the following commands:
 ```
-rxhf@rhf2s008:/usr/bin $ sudo apt-get install lora-gateway-bridge
-Reading package lists... Done
-Building dependency tree       
-Reading state information... Done
-The following NEW packages will be installed:
-  lora-gateway-bridge
-0 upgraded, 1 newly installed, 0 to remove and 139 not upgraded.
-Need to get 4,038 kB of archives.
-After this operation, 9,857 kB of additional disk space will be used.
-Get:1 https://artifacts.loraserver.io/packages/2.x/deb/ stable/main lora-gateway-bridge armhf 2.6.2 [4,038 kB]
-Fetched 4,038 kB in 4s (838 kB/s)                  
-Selecting previously unselected package lora-gateway-bridge.
-(Reading database ... 34244 files and directories currently installed.)
-Preparing to unpack .../lora-gateway-bridge_2.6.2_armhf.deb ...
-Unpacking lora-gateway-bridge (2.6.2) ...
-Setting up lora-gateway-bridge (2.6.2) ...
-
-
-
-
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 1CE2AFD36DBCCA00
+sudo echo "deb https://artifacts.loraserver.io/packages/2.x/deb stable main" | sudo tee /etc/apt/sources.list.d/loraserver.list
+sudo apt-get update
+```
+Install LoRa Gateway Bridge
+```
+sudo apt-get install lora-gateway-bridge
+```
+Result:
+```
 ---------------------------------------------------------------------------------
 A sample configuration file has been copied to: /etc/lora-gateway-bridge/lora-gateway-bridge.toml
 After setting the correct values, run the following command to start lora-gateway-bridge:
 
 $ sudo systemctl start lora-gateway-bridge
 ---------------------------------------------------------------------------------
+```
 
+### Starting LoRa Gateway Bridge
+How you need to (re)start and stop LoRa Gateway Bridge depends on if your platform uses systemd or init.d.
+**systemd**
+```
+sudo systemctl [start|stop|restart|status] lora-gateway-bridge
+```
+**init.d**
+```
+sudo /etc/init.d/lora-gateway-bridge [start|stop|restart|status]
+```
 
+### LoRa Gateway log output
+Now you’ve setup LoRa Gateway Bridge and your gateway is configured to forward it’s data to it, it is a good time to verify that data is actually comming in. This can be done by looking at the LoRa Gateway Bridge log output.
 
-
-Created symlink from /etc/systemd/system/multi-user.target.wants/lora-gateway-bridge.service to /lib/systemd/system/lora-gateway-bridge.service.
+Like the previous step, which command you need to use for viewing the log output depends on if your distribution uses init.d or systemd.
+**init.d**
+All logs are written to _/var/log/lora-gateway-bridge/lora-gateway-bridge.log. To view and follow this logfile:_
+```
+tail -f /var/log/lora-gateway-bridge/lora-gateway-bridge.log
+```
+**systemd**
+```
+journalctl -u lora-gateway-bridge -f -n 50
 ```
