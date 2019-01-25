@@ -8,9 +8,9 @@ Welcome to the LoRa server wiki!
 
 _The components are:_
 ***
-* LoRaWAN devices
+* LoRaWAN devices (_Installed in the 1-channel sensor_)
 ![](https://github.com/jordy33/loraserver/blob/master/images/03.sensor.png?raw=true)
- (_Installed in the 1-channel sensor_)
+ 
 
 (By Example panic button,weather station,smart meter...etc)
 ***
