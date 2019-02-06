@@ -25,3 +25,9 @@ I’m in the Mexico, so I uncommented CFG_us915 and commented out the European o
 // the HopeRF RFM95 boards.
 #define CFG_sx1276_radio 1
 ```
+
+The TTGO LoRa32 board uses a sx1276 radio, so that’s the one you should have uncommented.  If you are interested, this is also where you can turn up the log levels and define where they are output.  I set the level to debug (2) because I wanted to learn as much as possible about what was going on in there at runtime, and configured the failures to be written out to the Arduino Serial port since that’s where the serial monitor is connected:
+```
+#define LMIC_DEBUG_LEVEL 2
+#define LMIC_FAILURE_TO Serial
+```
