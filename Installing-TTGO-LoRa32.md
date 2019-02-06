@@ -13,14 +13,7 @@ Ensure you have installed both the SPIFFS and U8G2 libraries as shown (ignore th
 
 1. Goto https://github.com/matthijskooijman/arduino-lmic
 2. Choose ‘Clone or download’
-3. Download ZIP
-4. Mark the location
-5. Go to Arduino IDE
-6. Select ‘Sketch->Include Library->Add .ZIP Library’
-7. Select the downloaded Arduino-lmic-master.zip file from your download location
-
-The TTGO LoRa32 board I picked up uses a Semtech sx1276 chip to handle the LoRa communications. This is just a transceiver though, it does not implement the full LoRaWAN stack like some other products (notably those from Microchip, which is used in the The Things Uno). To get LoRaWAN working, there is a port of the IBM LMIC (LoRaMAC-in-C) library [[here]](https://github.com/matthijskooijman/arduino-lmic)for the Arduino platform that provides the stack. Add this to your Arduino library list in the usual manner.  If you want to dig into the dirty details on the LMIC library, there is a handy PDF out there that covers it well. [[here]](https://www.developpez.net/forums/attachments/p195381d1450200851/environnements-developpement/delphi/web-reseau/reseau-objet-connecte-lorawan-delphi/lmic-v1.5.pdf/)  There is one more step to take before the LMIC library is ready to go.  Find the config.h file for the LMIC library, and open it in your editor of choice.  Near the top of the file there are a couple lines that define the frequency range:
-
+3. Download and modify ZIP
 
 There is one more step to take before the LMIC library is ready to go.  Find the config.h file for the LMIC library, and open it in your editor of choice.  Near the top of the file there are a couple lines that define the frequency range:
 ```
@@ -43,3 +36,12 @@ The TTGO LoRa32 board uses a sx1276 radio, so that’s the one you should have u
 #define LMIC_DEBUG_LEVEL 2
 #define LMIC_FAILURE_TO Serial
 ```
+
+4. Mark the location
+5. Go to Arduino IDE
+6. Select ‘Sketch->Include Library->Add .ZIP Library’
+7. Select the downloaded Arduino-lmic-master.zip file from your download location
+
+The TTGO LoRa32 board I picked up uses a Semtech sx1276 chip to handle the LoRa communications. This is just a transceiver though, it does not implement the full LoRaWAN stack like some other products (notably those from Microchip, which is used in the The Things Uno). To get LoRaWAN working, there is a port of the IBM LMIC (LoRaMAC-in-C) library [[here]](https://github.com/matthijskooijman/arduino-lmic)for the Arduino platform that provides the stack. Add this to your Arduino library list in the usual manner.  If you want to dig into the dirty details on the LMIC library, there is a handy PDF out there that covers it well. [[here]](https://www.developpez.net/forums/attachments/p195381d1450200851/environnements-developpement/delphi/web-reseau/reseau-objet-connecte-lorawan-delphi/lmic-v1.5.pdf/)  There is one more step to take before the LMIC library is ready to go.  Find the config.h file for the LMIC library, and open it in your editor of choice.  Near the top of the file there are a couple lines that define the frequency range:
+
+
