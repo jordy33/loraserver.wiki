@@ -11,7 +11,7 @@ _The components are:_
 * LoRaWAN devices (_Installed in the 1-channel sensor_)  
 (By Example panic button,weather station,smart meter...etc)
 ![](https://github.com/jordy33/loraserver/blob/master/images/03.sensor.png?raw=true)
- 
+ [[here]](https://github.com/jordy33/loraserver/wiki/Installing-TTGO-LoRa32)
 
 
 ***
