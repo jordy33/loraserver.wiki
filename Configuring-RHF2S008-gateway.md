@@ -19,7 +19,7 @@ Add de last line:
         "gateway_ID": "b827ebFFFE764343",
         "server_address": "localhost",
         "serv_port_up": 1680,
-        "serv_port_down": 1680
+        "serv_port_down": 1680,
         "gps_tty_path": "/dev/serial1"
     }
 }
