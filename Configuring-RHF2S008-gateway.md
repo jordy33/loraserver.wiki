@@ -106,6 +106,12 @@ Create link to change configuration:
 ```
 sudo ln -sf global_conf_us915.json global_conf.json
 ```
+Check service
+```
+/opt/risinghf/pktfwd
+sudo ./pktfwd.sh
+```
+Exit and...
 Enable service and start:
 ```
 sudo systemctl enable pktfwd
