@@ -267,7 +267,9 @@ void loop() {
 ```
 Example ABP
 LoRa Server Settings:
+
 *DEV EUI= 01 02 03 04 05 06 07 08
+
 *DEVADDR = 03 FF 00 01
 
 ```
