@@ -1,5 +1,6 @@
 Welcome to the LoRa server wiki!
-Tutorial [[here](https://github.com/jordy33/loraserver/wiki)]
+
+## Tutorial [[here](https://github.com/jordy33/loraserver/wiki)]
 ### I.Stand Alone with Raspberry pi:
 1. Guide to install FULL LoRa Server Raspberrypi with RisingHF [[here](https://github.com/jordy33/loraserver/wiki/Install-LoRa-Server-Raspberry-pi--with-RisingHF---IoT-Discovery-Kit)]
 2. Guide to Configure Lora Server/Lora App Server [[here](https://github.com/jordy33/loraserver/wiki/Configuring-Lora-Server)]
