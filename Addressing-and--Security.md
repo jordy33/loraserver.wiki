@@ -8,8 +8,14 @@ The algorithm used for this is AES-128, similar to the algorithm used in the 802
 
 See Security for more information.
 
-Frame Counters
+### Frame Counters
 Frame Counters prevent replay attacks where an attacker re-transmits a previously recorded message. To prevent this, the network and the device must both reject messages that contain a frame counter that is lower than the expected frame counter.
 
-MAC Commands
+### MAC Commands
 The network server and device can perform network-related administration and management using MAC commands. The LoRaWAN specification specifies a number of commands that can be extended in future versions of LoRaWAN or extended with proprietary commands. There are commands for checking connectivity, requesting the status of a device, adapting the data rate of a device, and modifying channel settings.
+
+### Applications
+Applications in LoRaWAN and The Things Network have a 64 bit unique identifier (AppEUI). When you create an application, The Things Network’s account server allocates an AppEUI from the address block of The Things Network Foundation. This means that every application has at least an AppEUI that starts with 70B3D57ED. If you have your own AppEUIs, you can also add those to your application.
+
+### Gateways
+Gateways are manufactured with an embedded EUI, which can then be used to register the gateway on The Things Network. Although the configuration files of some gateways suggest that you can just choose an EUI for the gateway, this is not true. If your gateway did not come with an embedded EUI, you can use another EUI that you own, or configure an AppEUI that is registered to your account. You may also use an MQTT-based forwarder, which only needs a GatewayID (that you can choose yourself) instead of a GatewayEUI.
