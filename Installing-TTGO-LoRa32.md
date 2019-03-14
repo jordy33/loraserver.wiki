@@ -49,7 +49,13 @@ The first 64 (0-63) are 125kHz channels starting from 902.3 and spaced 200kHz ap
 The next 8 (64-71) are 500kHz channels starting at 903 and spaced, IIRC, 600kHz apart. 
 You probably want to have a loop call LMIC_disableChannel on 0-7, 16-64, and 66-71.
 
-OTAA Example
+### OTAA Example
+_LoRa Server Settings:_
+Application Key
+```
+2b 7e 15 16 28 ae d2 a6 ab f7 15 88 09 cf 4f 3c
+```
+Code
 ```
 #include <lmic.h>
 #include <hal/hal.h>
@@ -265,8 +271,8 @@ void loop() {
     
 }
 ```
-Example ABP
-LoRa Server Settings:
+### Example ABP
+_LoRa Server Settings:_
 
 *DEV EUI= 01 02 03 04 05 06 07 08
 
