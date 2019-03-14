@@ -232,7 +232,7 @@ void setup() {
     Serial.begin(115200);
     u8x8.begin();
     u8x8.setFont(u8x8_font_chroma48medium8_r);
-    u8x8.drawString(0, 1, "LoRaWAN LMiC");
+    u8x8.drawString(0, 1, "LoRaWAN OTAA");
     Serial.println(F("Starting"));
 
     #ifdef VCC_ENABLE
@@ -248,9 +248,12 @@ void setup() {
     LMIC_reset();
     // Configure channels
     
-    for (int i = 8; i < 72; i++) {
+    for (int i = 8; i < 64; i++) {
         LMIC_disableChannel(i);
       
+    }
+    for (int i = 65; i < 72; i++) {      
+        LMIC_disableChannel(i);
     }
     /*
     for (int i = 65; i < 72; i++) {      
@@ -296,6 +299,7 @@ static const PROGMEM u1_t NWKSKEY[16] = { 0x2B, 0x7E, 0x15, 0x16, 0x28, 0xAE, 0x
 // network.
 static const u1_t PROGMEM APPSKEY[16] = { 0x2B, 0x7E, 0x15, 0x16, 0x28, 0xAE, 0xD2, 0xA6, 0xAB, 0xF7, 0x15, 0x88, 0x09, 0xCF, 0x4F, 0x3C };
 static const u1_t PROGMEM DEVEUI[8]= { 0x08, 0x07, 0x06, 0x05, 0x04, 0x03, 0x02, 0x01 };
+static const u1_t PROGMEM APPEUI[8]= { 0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xD5, 0xB3, 0x70 };
 
 // LoRaWAN end-device address (DevAddr)
 static const u4_t DEVADDR = 0x03FF0001 ; // <-- Change this address for every node!
@@ -303,7 +307,7 @@ static const u4_t DEVADDR = 0x03FF0001 ; // <-- Change this address for every no
 // These callbacks are only used in over-the-air activation, so they are
 // left empty here (we cannot leave them out completely unless
 // DISABLE_JOIN is set in config.h, otherwise the linker will complain).
-void os_getArtEui (u1_t* buf) { }
+void os_getArtEui (u1_t* buf) { memcpy_P(buf, APPEUI, 8);}
 void os_getDevEui (u1_t* buf) { memcpy_P(buf, DEVEUI, 8); }
 void os_getDevKey (u1_t* buf) { memcpy_P(buf, APPSKEY, 16);}
 
@@ -462,9 +466,12 @@ void setup() {
     os_init();
     // Reset the MAC state. Session and pending data transfers will be discarded.
     LMIC_reset();
-   for (int i = 8; i < 72; i++) {
+    for (int i = 8; i < 64; i++) {
         LMIC_disableChannel(i);
       
+    }
+    for (int i = 65; i < 72; i++) {      
+        LMIC_disableChannel(i);
     }
     uint8_t appskey[sizeof(APPSKEY)];
     uint8_t nwkskey[sizeof(NWKSKEY)];
