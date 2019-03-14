@@ -4,3 +4,4 @@ Welcome to the loraserver wiki!
 2. LoRaWAN-Frequencies [[here](https://github.com/jordy33/loraserver/wiki/LoRaWAN-Frequencies)]
 3. Modulation and datarate [[here](https://github.com/jordy33/loraserver/wiki/Modulation-and-Data-Rate)]
 4. Addressing and Security [[here](https://github.com/jordy33/loraserver/wiki/Addressing-and--Security)]
+5. LoRaWAN Address Space [[here](https://github.com/jordy33/loraserver/wiki/LoRaWAN-Address-Space)]
