@@ -164,6 +164,8 @@ sudo ln -sf global_conf_us915_ch56-63_71.json global_conf.json
 ```
 Channels:
 ```
+channel56: 913500000 hzmin_dr0max_dr3
+channel57: 913700000 hzmin_dr0max_dr3
 channel58: 913900000 hzmin_dr0max_dr3
 channel59: 914100000 hzmin_dr0max_dr3
 channel60: 914300000 hzmin_dr0max_dr3
@@ -207,13 +209,13 @@ AT+CH=71, 0
 Configure 7 channels to the Radio with the following commands:
 
 AT+CH=0, 913.5,DR0,DR3
-AT+CH=0, 913.7,DR0,DR3
-AT+CH=0, 913.9,DR0,DR3
-AT+CH=1, 914.1,DR0,DR3
-AT+CH=2, 914.3,DR0,DR3
-AT+CH=3, 914.5,DR0,DR3
-AT+CH=4, 914.7,DR0,DR3
-AT+CH=5, 914.9,DR0,DR3
+AT+CH=1, 913.7,DR0,DR3
+AT+CH=2, 913.9,DR0,DR3
+AT+CH=3, 914.1,DR0,DR3
+AT+CH=4, 914.3,DR0,DR3
+AT+CH=5, 914.5,DR0,DR3
+AT+CH=6, 914.7,DR0,DR3
+AT+CH=7, 914.9,DR0,DR3
 ```
 
 ### Installing MQTT:
