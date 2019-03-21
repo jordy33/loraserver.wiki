@@ -172,8 +172,6 @@ channel60: 914300000 hzmin_dr0max_dr3
 channel61: 914500000 hzmin_dr0max_dr3
 channel62: 914700000 hzmin_dr0max_dr3
 channel63: 914900000 hzmin_dr0max_dr3
-channel64: 903000000 hzmin_dr4max_dr4
-channel65: 904600000 hzmin_dr4max_dr4
 ```
 ```
 "SX1301_conf": {
