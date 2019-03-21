@@ -138,6 +138,83 @@ Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Gateway reset successfully
 Jan 21 18:56:12 rhf2s008 pktfwd.sh[28186]: Packet_forwarder V1 protocol selected
 ```
 
+### Programming RHF3M076B modem:
+```
+Delete channel command:
+
+AT+CH=1, 0
+AT+CH=2, 0
+AT+CH=3, 0
+...
+AT+CH=71, 0
+Configure 7 channels to the Radio with the following commands:
+
+AT+CH=0, 902.3,DR0,DR3
+AT+CH=1, 902.5,DR0,DR3
+AT+CH=2, 902.7,DR0,DR3
+AT+CH=3, 902.9,DR0,DR3
+AT+CH=4, 903.1,DR0,DR3
+AT+CH=5, 903.3,DR0,DR3
+AT+CH=6, 903.5,DR0,DR3
+AT+CH=7, 903.7,DR0,DR3
+```
+### For testing other bands (Ch56-63)
+```
+sudo ln -sf global_conf_us915_ch56-63_71.json global_conf.json
+```
+Channels:
+```
+channel58: 913900000 hzmin_dr0max_dr3
+channel59: 914100000 hzmin_dr0max_dr3
+channel60: 914300000 hzmin_dr0max_dr3
+channel61: 914500000 hzmin_dr0max_dr3
+channel62: 914700000 hzmin_dr0max_dr3
+channel63: 914900000 hzmin_dr0max_dr3
+channel64: 903000000 hzmin_dr4max_dr4
+channel65: 904600000 hzmin_dr4max_dr4
+```
+```
+"SX1301_conf": {
+        "lorawan_public": true,
+        "clksrc": 1,
+        "antenna_gain": 0,
+        "radio_0": {
+            "enable": true,
+            "type": "SX1257",
+            "freq": 913900000,
+            "rssi_offset": -166.0,
+            "tx_enable": true,
+            "tx_freq_min": 902000000,
+            "tx_freq_max": 928000000
+        },
+        "radio_1": {
+            "enable": true,
+            "type": "SX1257",
+            "freq": 914600000,
+            "rssi_offset": -166.0,
+            "tx_enable": false
+        },
+```
+Programming the RHF3M076B modem:
+```
+Delete channel command:
+
+AT+CH=1, 0
+AT+CH=2, 0
+AT+CH=3, 0
+...
+AT+CH=71, 0
+Configure 7 channels to the Radio with the following commands:
+
+AT+CH=0, 913.5,DR0,DR3
+AT+CH=0, 913.7,DR0,DR3
+AT+CH=0, 913.9,DR0,DR3
+AT+CH=1, 914.1,DR0,DR3
+AT+CH=2, 914.3,DR0,DR3
+AT+CH=3, 914.5,DR0,DR3
+AT+CH=4, 914.7,DR0,DR3
+AT+CH=5, 914.9,DR0,DR3
+```
 
 ### Installing MQTT:
 First things first, update your packages.
